@@ -5,7 +5,7 @@
 <br />
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/zain-rizwan243?style=for-the-badge&color=6dff9a&labelColor=0b0c0d" alt="Followers" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub-contributions-api.jogruber.de%2Fv4%2Fzain-rizwan243%3Fy%3Dlast&query=%24.total.lastYear&label=CONTRIBUTIONS&style=for-the-badge&color=6dff9a&labelColor=0b0c0d" alt="Contributions" />
   <img src="https://img.shields.io/github/last-commit/zain-rizwan243/zain-rizwan243?style=for-the-badge&color=6dff9a&labelColor=0b0c0d" alt="Last Commit" />
   <img src="https://img.shields.io/badge/profile-zain--rizwan243-6dff9a?style=for-the-badge&labelColor=0b0c0d" alt="GitHub User" />
 </p>
@@ -58,9 +58,4 @@
   <img src="https://img.shields.io/badge/Technical%20Troubleshooting-6dff9a?style=for-the-badge&logoColor=0b0c0d" alt="Technical Troubleshooting" />
   <img src="https://img.shields.io/badge/Quality%20Assurance-6dff9a?style=for-the-badge&logoColor=0b0c0d" alt="Quality Assurance" />
   <img src="https://img.shields.io/badge/Event%20%26%20Logistics%20Management-6dff9a?style=for-the-badge&logoColor=0b0c0d" alt="Event and Logistics Management" />
-</p>
-
-### 📈 Contribution Stats
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=zain-rizwan243&hide_border=true&background=0b0c0d&ring=6dff9a&fire=6dff9a&currStreakNum=6dff9a&sideNums=ffffff&currStreakLabel=6dff9a&sideLabels=9aa0a6&dates=6b7280&v=2" width="480" alt="Streak Stats" />
 </p>
