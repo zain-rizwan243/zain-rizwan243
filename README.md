@@ -62,5 +62,5 @@
 
 ### 📈 Contribution Stats
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=zain-rizwan243&hide_border=true&background=0b0c0d&ring=6dff9a&fire=6dff9a&currStreakNum=6dff9a&sideNums=ffffff&currStreakLabel=6dff9a&sideLabels=9aa0a6&dates=6b7280" width="480" alt="Streak Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=zain-rizwan243&hide_border=true&background=0b0c0d&ring=6dff9a&fire=6dff9a&currStreakNum=6dff9a&sideNums=ffffff&currStreakLabel=6dff9a&sideLabels=9aa0a6&dates=6b7280&v=2" width="480" alt="Streak Stats" />
 </p>
